@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة LG | المركز المعتمد للخدمة المنزلية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-lg: #a50034; /* أحمر LG المميّز */
+            --dark-grey: #2d2d2d;
+            --accent-silver: #a0a0a0;
+            --white: #ffffff;
+            --bg-light: #f4f7f9;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            background: var(--bg-light);
+            color: #333;
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* الهيدر */
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 26px; font-weight: 900; color: var(--primary-lg); letter-spacing: 1px; }
+        .logo span { color: var(--dark-grey); }
+
+        /* الواجهة الرئيسية */
+        .hero-lg {
+            background: linear-gradient(rgba(165, 0, 52, 0.85), rgba(0, 0, 0, 0.8)), 
+                        url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+        .hero-lg h1 { font-size: 3.2rem; margin: 0; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+        .hero-lg p { font-size: 1.3rem; margin: 20px auto; max-width: 800px; opacity: 0.9; }
+
+        /* بطاقة الاتصال السريع */
+        .contact-mid-card {
+            background: white;
+            margin: -60px auto 40px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+            width: 85%;
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            border-top: 8px solid var(--primary-lg);
+        }
+        .contact-mid-card h2 { color: var(--primary-lg); margin-bottom: 25px; font-size: 2rem; }
+        .btns-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .call-btn-lg {
+            background: var(--primary-lg);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            flex: 1;
+            min-width: 280px;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 8px 20px rgba(165, 0, 52, 0.3);
+        }
+        .call-btn-lg:hover { transform: translateY(-5px); background: #820029; }
+
+        /* الأرقام التفاعلية */
+        .stats-wrap {
+            background: var(--dark-grey);
+            color: white;
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .stat-item { margin: 15px; }
+        .stat-item h2 { font-size: 3.5rem; color: var(--primary-lg); margin: 0; }
+        .stat-item p { font-size: 1.2rem; font-weight: bold; color: var(--accent-silver); }
+
+        /* محتوى الخدمات */
+        .seo-content { padding: 80px 10%; background: white; }
+        .seo-content h2 { color: var(--primary-lg); font-size: 2.3rem; border-right: 6px solid var(--primary-lg); padding-right: 15px; margin-bottom: 35px; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-box { 
+            background: #ffffff; 
+            padding: 30px; 
+            border-radius: 15px; 
+            border: 1px solid #eee;
+            border-bottom: 5px solid var(--primary-lg); 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+        .feature-box:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .feature-box h3 { color: var(--dark-grey); font-size: 1.5rem; margin-top: 0; }
+
+        /* قسم الفورم والمعلومات */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 70px 10%; }
+        .info-card { background: var(--primary-lg); color: white; padding: 45px; border-radius: 25px; }
+        .form-white { background: white; padding: 45px; border-radius: 25px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 10px; font-family: 'Cairo'; font-size: 1rem; }
+        .btn-submit { background: var(--primary-lg); color: white; border: none; padding: 18px; width: 100%; border-radius: 10px; font-weight: 900; font-size: 1.2rem; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover { background: #820029; }
+
+        /* الأزرار العائمة المطورة */
+        .float-wrap { 
+            position: fixed; 
+            bottom: 30px; 
+            left: 25px; 
+            z-index: 9999; 
+            display: flex; 
+            flex-direction: column; 
+            gap: 20px; 
+        }
+        .f-circle { 
+            width: 65px; 
+            height: 65px; 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: white; 
+            font-size: 30px; 
+            text-decoration: none; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3); 
+            position: relative;
+            transition: 0.3s transform;
+        }
+        .f-circle:hover { transform: scale(1.1); }
+        .f-wa { background: #25d366; }
+        .f-call { background: var(--primary-lg); }
+
+        /* تأثير النبض والموجات لزر الاتصال */
+        .f-call::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: var(--primary-lg);
+            opacity: 0.6;
+            z-index: -1;
+            animation: ripple 2s infinite;
+        }
+        @keyframes ripple {
+            0% { transform: scale(1); opacity: 0.6; }
+            100% { transform: scale(1.8); opacity: 0; }
+        }
+
+        footer { background: #1a1a1a; color: white; padding: 60px 10% 20px; text-align: center; }
+        .disclaimer { border: 1px dashed #555; padding: 20px; margin-bottom: 30px; color: #aaa; font-size: 0.85rem; }
+
+        @media (max-width: 850px) {
+            .form-grid { grid-template-columns: 1fr; padding: 40px 5%; }
+            .hero-lg h1 { font-size: 2.2rem; }
+            .contact-mid-card { width: 90%; padding: 25px; }
+            .call-btn-lg { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">LG <span>SERVICE</span></div>
+        <div style="font-weight: 900; color: var(--primary-lg); font-size: 1.2rem;">01555146374</div>
+    </header>
+
+    <section class="hero-lg">
+        <h1>مركز صيانة LG المعتمد</h1>
+        <p>نحن نوفر لك حلولاً ذكية لإصلاح غسالات، ثلاجات، وشاشات LG بأحدث التقنيات وبقطع غيار أصلية 100%.</p>
+    </section>
+
+    <div class="contact-mid-card">
+        <h2>بلاغات الأعطال والخط الساخن</h2>
+        <div class="btns-wrap">
+            <a href="tel:01555146374" class="call-btn-lg"><i class="fas fa-phone-alt"></i> 01555146374</a>
+        </div>
+        <p style="margin-top: 20px; font-weight: bold; color: #555;">دعم فني متخصص لتقنيات الـ Inverter و ThinQ</p>
+    </div>
+
+    <section class="stats-wrap" id="stats-trigger">
+        <div class="stat-item"><h2 class="counter" data-target="25">0</h2><p>عشرون عاماً من الخبرة</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="150">0</h2><p>مهندس وفني متخصص</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="100">0</h2><p>% ضمان على القطع</p></div>
+    </section>
+
+    <section class="seo-content">
+        <h2>خدمات صيانة LG الاحترافية</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h3>🔄 غسالات LG</h3>
+                <p>صيانة شاملة لمحركات AI DD، وتغيير طلمبات الصرف وتصليح كروت التحكم بقطع أصلية.</p>
+            </div>
+            <div class="feature-box">
+                <h3>❄️ ثلاجات LG</h3>
+                <p>إصلاح مشاكل التبريد، شحن فريون أصلي، وصيانة ضواغط الـ Linear Inverter المتطورة.</p>
+            </div>
+            <div class="feature-box">
+                <h3>💎 شاشات LG</h3>
+                <p>صيانة شاشات OLED و NanoCell، تغيير المساطر (Backlight) وإصلاح دوائر الباور والصورة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-grid">
+        <div class="info-card">
+            <h2>لماذا تختار خدمة LG؟</h2>
+            <p>لأننا نعلم قيمة أجهزتك، نوفر لك مهندسين مدربين خصيصاً على أنظمة LG المعقدة لضمان عودة الجهاز لحالته الأصلية.</p>
+            <div style="font-size: 2rem; margin: 30px 0; font-weight: 900;">
+                <p><i class="fas fa-headset"></i> اتصل نصلك فوراً</p>
+                <p>01555146374</p>
+            </div>
+            <p><i class="fas fa-check-double"></i> خدمة منزلية خلال 24 ساعة.</p>
+            <p><i class="fas fa-check-double"></i> شهادة ضمان معتمدة من المركز.</p>
+        </div>
+        <div class="form-white">
+            <h3>طلب صيانة فورية</h3>
+            <form id="serviceForm">
+                <input type="text" placeholder="اسم العميل" required>
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <select required>
+                    <option value="">نوع جهاز LG</option>
+                    <option>غسالة ملابس</option>
+                    <option>ثلاجة / ديب فريزر</option>
+                    <option>شاشة ذكية</option>
+                    <option>تكييف هواء</option>
+                    <option>مايكروويف</option>
+                </select>
+                <textarea rows="4" placeholder="العنوان ووصف موجز للعطل"></textarea>
+                <button type="submit" class="btn-submit">تأكيد طلب الصيانة</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="float-wrap">
+        <a href="https://wa.me/201555146374" class="f-circle f-wa" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:01555146374" class="f-circle f-call">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <footer>
+        <div class="disclaimer">
+            تنبيه: هذا الموقع ملك لمركز صيانة حر ومستقل يقدم خدمات الإصلاح لأجهزة LG بقطع غيار أصلية، ونحن لا نمثل الموقع الرسمي لشركة LG العالمية في مصر.
+        </div>
+        <p>© 2026 جميع الحقوق محفوظة لمركز صيانة LG المطور</p>
+    </footer>
+
+    <script>
+        // الأرقام المتحركة عند الوصول إليها
+        const counters = document.querySelectorAll('.counter');
+        const startStats = () => {
+            counters.forEach(counter => {
+                const update = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / 100;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(update, 25);
+                    } else { counter.innerText = target; }
+                };
+                update();
+            });
+        };
+        let observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) startStats();
+        }, { threshold: 0.5 });
+        observer.observe(document.querySelector('#stats-trigger'));
+
+        // معالجة نموذج الطلب
+        document.getElementById('serviceForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.innerHTML = `
+                <div style="text-align:center; padding: 40px 0;">
+                    <i class="fas fa-check-circle" style="font-size: 5rem; color: #25d366; margin-bottom: 20px;"></i>
+                    <h3 style="color: var(--primary-lg);">تم إرسال طلبك بنجاح!</h3>
+                    <p>سيقوم فريق الدعم الفني بالاتصال بك خلال دقائق لتأكيد موعد الزيارة.</p>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>

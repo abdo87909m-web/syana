@@ -1,0 +1,257 @@
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة يونيون اير | المركز المعتمد للخدمة المنزلية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-union: #0056b3; /* أزرق يونيون اير */
+            --accent-orange: #ff6600; /* برتقالي يونيون اير */
+            --dark-blue: #003d7a;
+            --accent-gray: #333333;
+            --white: #ffffff;
+            --bg-light: #f4f7f9;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            background: var(--bg-light);
+            color: #333;
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* الهيدر */
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 26px; font-weight: 900; color: var(--primary-union); letter-spacing: 1px; }
+        .logo span { color: var(--accent-orange); }
+
+        /* الواجهة */
+        .hero-union {
+            background: linear-gradient(rgba(0, 86, 179, 0.9), rgba(0, 61, 122, 0.8)), 
+                        url('https://www.transparenttextures.com/patterns/pinstriped-suit.png');
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+        .hero-union h1 { font-size: 3.5rem; margin: 0; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+        .hero-union p { font-size: 1.4rem; margin: 20px auto; max-width: 800px; }
+
+        /* أزرار الاتصال */
+        .contact-mid-card {
+            background: white;
+            margin: -60px auto 40px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+            width: 85%;
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            border-top: 8px solid var(--accent-orange);
+        }
+        .contact-mid-card h2 { color: var(--primary-union); margin-bottom: 25px; }
+        .btns-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .call-btn-union {
+            background: var(--accent-orange);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            flex: 1;
+            min-width: 280px;
+            transition: 0.3s;
+            box-shadow: 0 8px 20px rgba(255, 102, 0, 0.3);
+        }
+        .call-btn-union:hover { transform: translateY(-5px); background: #e65c00; }
+
+        /* الأرقام المتحركة */
+        .stats-wrap {
+            background: var(--dark-blue);
+            color: white;
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .stat-item h2 { font-size: 3.5rem; color: var(--accent-orange); margin: 0; }
+        .stat-item p { font-size: 1.2rem; font-weight: bold; }
+
+        /* محتوى SEO */
+        .seo-content { padding: 80px 10%; background: white; }
+        .seo-content h2 { color: var(--primary-union); font-size: 2.3rem; border-right: 6px solid var(--accent-orange); padding-right: 15px; margin-bottom: 35px; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-box { 
+            background: #fdfdfd; 
+            padding: 30px; 
+            border-radius: 15px; 
+            border-bottom: 5px solid var(--primary-union); 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+        .feature-box:hover { transform: translateY(-10px); }
+
+        /* المحافظات */
+        .districts { padding: 60px 10%; text-align: center; }
+        .pill-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 25px; }
+        .pill { background: white; border: 1.5px solid var(--primary-union); color: var(--primary-union); padding: 8px 18px; border-radius: 25px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .pill:hover { background: var(--primary-union); color: white; }
+
+        /* الفورم */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 70px 10%; }
+        .info-card { background: var(--primary-union); color: white; padding: 45px; border-radius: 25px; }
+        .form-white { background: white; padding: 45px; border-radius: 25px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 10px; font-family: 'Cairo'; box-sizing: border-box; }
+        .btn-submit { background: var(--accent-orange); color: white; border: none; padding: 18px; width: 100%; border-radius: 10px; font-weight: 900; font-size: 1.2rem; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover { background: #e65c00; }
+
+        /* عائم */
+        .float-wrap { position: fixed; bottom: 30px; left: 30px; z-index: 2000; display: flex; flex-direction: column; gap: 15px; }
+        .f-circle { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .f-wa { background: #25d366; }
+        .f-call { background: var(--accent-orange); animation: pulse 2s infinite; }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+
+        footer { background: #002b5c; color: white; padding: 60px 10% 20px; text-align: center; }
+        .disclaimer { border: 1px dashed var(--accent-orange); padding: 20px; margin-bottom: 30px; color: #ddd; font-size: 0.9rem; }
+
+        @media (max-width: 850px) {
+            .form-grid { grid-template-columns: 1fr; }
+            .hero-union h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">UNIONAIRE <span>SERVICE</span></div>
+        <div style="font-weight: 900; color: var(--primary-union); font-size: 1.2rem;">01555146374</div>
+    </header>
+
+    <section class="hero-union">
+        <h1>صيانة يونيون اير المعتمدة</h1>
+        <p>المركز الرائد لإصلاح تكييفات، غسالات، وبوتاجازات يونيون اير بقطع غيار أصلية وضمان معتمد على كافة أعمال الصيانة.</p>
+    </section>
+
+    <div class="contact-mid-card">
+        <h2>بلاغات أعطال يونيون اير - الخط الساخن</h2>
+        <div class="btns-wrap">
+            <a href="tel:01555146374" class="call-btn-union"><i class="fas fa-phone-alt"></i> 01555146374</a>
+        </div>
+        <p style="margin-top: 20px; font-weight: bold; color: #666;">مهندسون متخصصون لإصلاح جميع أجهزة يونيون اير بالمنزل</p>
+    </div>
+
+    <section class="stats-wrap" id="stats-trigger">
+        <div class="stat-item"><h2 class="counter" data-target="20">0</h2><p>عام من التميز</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="200">0</h2><p>فني متخصص</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="27">0</h2><p>محافظة</p></div>
+    </section>
+
+    <section class="seo-content">
+        <h2>لماذا تختار خدمة صيانة يونيون اير؟</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h3>🌬️ صيانة التكييفات</h3>
+                <p>تنظيف دوري، شحن فريون، وإصلاح أعطال الكروت والمواتير لتكييفات يونيون اير (آي كوك، جيت، ارتيفاي).</p>
+            </div>
+            <div class="feature-box">
+                <h3>🔥 بوتاجازات يونيون اير</h3>
+                <p>إصلاح مفاتيح الإشعال الذاتي، تسليك الفواني، وتغيير زجاج الأفران بقطع غيار أصلية 100%.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🛡️ ضمان شامل</h3>
+                <p>نقدم ضماناً حقيقياً على قطع الغيار المستبدلة لضمان استمرارية كفاءة الجهاز بعد الصيانة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="districts">
+        <h2>تغطية خدماتنا في جميع أنحاء الجمهورية</h2>
+        <div class="pill-wrap">
+            <span class="pill">القاهرة</span><span class="pill">الجيزة</span><span class="pill">الإسكندرية</span>
+            <span class="pill">المنصورة</span><span class="pill">المحلة</span><span class="pill">المنوفية</span>
+            <span class="pill">الفيوم</span><span class="pill">بني سويف</span><span class="pill">البحيرة</span>
+        </div>
+    </section>
+
+    <section class="form-grid">
+        <div class="info-card">
+            <h2>دعم عملاء يونيون اير</h2>
+            <p>اترك بياناتك وسيقوم فريق الدعم الفني بالرد عليك في غضون 15 دقيقة لتأكيد موعد الصيانة.</p>
+            <div style="font-size: 2rem; margin: 30px 0; font-weight: 900;">
+                <p><i class="fas fa-tools"></i> 01555146374</p>
+            </div>
+            <p><i class="fas fa-check-circle"></i> صيانة فورية في نفس اليوم.</p>
+            <p><i class="fas fa-check-circle"></i> قطع غيار يونيون اير الأصلية.</p>
+        </div>
+        <div class="form-white">
+            <h3>طلب صيانة منزلية</h3>
+            <form>
+                <input type="text" placeholder="الاسم" required>
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <select required>
+                    <option value="">نوع الجهاز</option>
+                    <option>تكييف يونيون اير</option>
+                    <option>غسالة يونيون اير</option>
+                    <option>بوتاجاز يونيون اير</option>
+                    <option>شاشة يونيون اير</option>
+                </select>
+                <textarea rows="4" placeholder="العنوان ووصف موجز للعطل"></textarea>
+                <button type="submit" class="btn-submit">تأكيد الطلب</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="float-wrap">
+        <a href="https://wa.me/201555146374" class="f-circle f-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01555146374" class="f-circle f-call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <footer>
+        <div class="disclaimer">
+            ⚠️ تنبيه: نحن مركز صيانة حر خارجي متخصص في أجهزة يونيون اير ونقدم خدمة الإصلاح المنزلي الفوري، ولسنا الموقع الرسمي للشركة.
+        </div>
+        <p>© 2026 جميع الحقوق محفوظة لمركز خدمة يونيون اير</p>
+    </footer>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        const speed = 100;
+        const startStats = () => {
+            counters.forEach(counter => {
+                const update = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(update, 20);
+                    } else { counter.innerText = target; }
+                };
+                update();
+            });
+        };
+        let observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) startStats();
+        }, { threshold: 0.5 });
+        observer.observe(document.querySelector('#stats-trigger'));
+    </script>
+</body>
+</html>

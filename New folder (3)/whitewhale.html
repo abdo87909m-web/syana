@@ -1,0 +1,238 @@
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة وايت ويل | المركز المعتمد للخدمة المنزلية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-whale: #0077b6; /* أزرق وايت ويل */
+            --dark-whale: #023e8a;
+            --accent-silver: #f8f9fa;
+            --white: #ffffff;
+            --text-dark: #2b2d42;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            background: var(--accent-silver);
+            color: var(--text-dark);
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* الهيدر */
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 26px; font-weight: 900; color: var(--primary-whale); }
+        .logo span { color: #8d99ae; }
+
+        /* الواجهة */
+        .hero-whale {
+            background: linear-gradient(rgba(0, 119, 182, 0.8), rgba(2, 62, 138, 0.9)), 
+                        url('https://www.transparenttextures.com/patterns/clean-gray-paper.png');
+            color: white;
+            padding: 110px 20px;
+            text-align: center;
+            border-bottom: 10px solid #caf0f8;
+        }
+        .hero-whale h1 { font-size: 3.2rem; margin: 0; font-weight: 900; }
+        .hero-whale p { font-size: 1.3rem; margin: 15px auto; max-width: 700px; }
+
+        /* أزرار الاتصال */
+        .contact-mid-card {
+            background: white;
+            margin: -50px auto 40px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            width: 80%;
+            max-width: 850px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+        .btns-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 25px; }
+        .call-btn-whale {
+            background: var(--primary-whale);
+            color: white;
+            padding: 15px 45px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            transition: 0.3s;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 119, 182, 0.3);
+        }
+        .call-btn-whale:hover { background: var(--dark-whale); transform: translateY(-3px); }
+
+        /* الأرقام المتحركة */
+        .stats-wrap {
+            padding: 50px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+            background: #fff;
+        }
+        .stat-item h2 { font-size: 3rem; color: var(--primary-whale); margin: 0; }
+        .stat-item p { font-weight: bold; color: #555; }
+
+        /* محتوى SEO */
+        .seo-content { padding: 80px 10%; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .feature-box { background: white; padding: 30px; border-radius: 10px; border-right: 5px solid var(--primary-whale); box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+        .feature-box h3 { color: var(--primary-whale); margin-top: 0; }
+
+        /* المحافظات */
+        .districts { padding: 40px 10%; text-align: center; background: #e9ecef; }
+        .pill { display: inline-block; background: white; color: var(--primary-whale); padding: 7px 18px; margin: 6px; border-radius: 20px; font-size: 0.95rem; font-weight: 600; border: 1px solid var(--primary-whale); }
+
+        /* الفورم */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 70px 10%; }
+        .info-card { background: var(--text-dark); color: white; padding: 40px; border-radius: 15px; }
+        .form-white { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        input, select, textarea { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #dee2e6; border-radius: 6px; font-family: 'Cairo'; }
+        .btn-submit { background: var(--primary-whale); color: white; border: none; padding: 15px; width: 100%; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 1.1rem; }
+
+        /* عائم */
+        .float-wrap { position: fixed; bottom: 30px; left: 30px; z-index: 2000; display: flex; flex-direction: column; gap: 15px; }
+        .f-circle { width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 30px; text-decoration: none; box-shadow: 0 8px 15px rgba(0,0,0,0.2); }
+        .f-wa { background: #25d366; }
+        .f-call { background: var(--primary-whale); animation: pulse 2s infinite; }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+
+        footer { background: #1a1c2c; color: #a0a0a0; padding: 60px 10% 20px; text-align: center; }
+        .disclaimer { border-top: 1px solid #333; padding-top: 20px; margin-bottom: 20px; font-size: 0.85rem; line-height: 1.6; }
+
+        @media (max-width: 850px) {
+            .form-grid { grid-template-columns: 1fr; }
+            .hero-whale h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">WHITE <span>WHALE</span></div>
+        <div style="font-weight: 900; color: var(--primary-whale); font-size: 1.2rem;">01555146374</div>
+    </header>
+
+    <section class="hero-whale">
+        <h1>صيانة وايت ويل المعتمدة</h1>
+        <p>المركز المتخصص لإصلاح ثلاجات، غسالات، وديب فريزر وايت ويل. نستخدم أحدث أجهزة الفحص الرقمي لضمان دقة الإصلاح.</p>
+    </section>
+
+    <div class="contact-mid-card">
+        <h2 style="color: var(--primary-whale);">بلاغات الأعطال والدعم الفني</h2>
+        <div class="btns-wrap">
+            <a href="tel:01555146374" class="call-btn-whale"><i class="fas fa-phone-alt"></i> 01555146374</a>
+        </div>
+        <p style="margin-top: 15px; font-weight: bold; color: #666;">خدمة منزلية متكاملة بقطع غيار أصلية</p>
+    </div>
+
+    <section class="stats-wrap" id="stats-trigger">
+        <div class="stat-item"><h2 class="counter" data-target="15">0</h2><p>خبرة صيانة</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="120">0</h2><p>مهندس وفني</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="100">0</h2><p>% ضمان معتمد</p></div>
+    </section>
+
+    <section class="seo-content">
+        <h2 style="text-align: center; margin-bottom: 40px; color: var(--dark-whale);">خدمات صيانة أجهزة وايت ويل</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h3>❄️ ثلاجات وايت ويل</h3>
+                <p>إصلاح تسريب الفريون، تغيير الثرموستات، وصيانة كروت التحكم لثلاجات وايت ويل الـ No-Frost بالمنزل.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🧺 غسالات وايت ويل</h3>
+                <p>تغيير رمان بلي، صليبة، وطلمبات طرد المياه لغسالات وايت ويل الفول أوتوماتيك بضمان عام كامل.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🧊 ديب فريزر وايت ويل</h3>
+                <p>صيانة فورية لأعطال الموتور ومروحة التبريد لضمان الحفاظ على المجمدات بأعلى كفاءة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="districts">
+        <h2>نخدمكم في جميع محافظات مصر</h2>
+        <div class="pill">القاهرة الكبرى</div><div class="pill">الإسكندرية</div><div class="pill">طنطا</div>
+        <div class="pill">المنصورة</div><div class="pill">الزقازيق</div><div class="pill">بني سويف</div>
+    </section>
+
+    <section class="form-grid">
+        <div class="info-card">
+            <h3>لماذا تختار وايت ويل؟</h3>
+            <p>لأننا نوفر قطع غيار يابانية وكورية أصلية تضمن لجهازك العمر الطويل والأداء المثالي.</p>
+            <div style="font-size: 1.8rem; margin: 25px 0; color: #caf0f8;">
+                <p><i class="fas fa-headset"></i> 01555146374</p>
+            </div>
+            <ul style="list-style: none; padding: 0;">
+                <li><i class="fas fa-check-circle"></i> خصم 25% على الفحص الشامل.</li>
+                <li><i class="fas fa-check-circle"></i> فنيون مدربون على أعلى مستوى.</li>
+            </ul>
+        </div>
+        <div class="form-white">
+            <h3>حجز موعد زيارة</h3>
+            <form>
+                <input type="text" placeholder="الاسم الكريم" required>
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <select required>
+                    <option value="">نوع جهاز وايت ويل</option>
+                    <option>ثلاجة وايت ويل</option>
+                    <option>غسالة وايت ويل</option>
+                    <option>ديب فريزر وايت ويل</option>
+                    <option>تكييف وايت ويل</option>
+                </select>
+                <textarea rows="3" placeholder="تفاصيل المشكلة والعنوان"></textarea>
+                <button type="submit" class="btn-submit">تأكيد الطلب</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="float-wrap">
+        <a href="https://wa.me/201555146374" class="f-circle f-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01555146374" class="f-circle f-call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <footer>
+        <div class="disclaimer">
+            إخلاء مسؤولية: نحن مركز صيانة حر (غير رسمي) متخصصون في تقديم خدمات الإصلاح المنزلي لأجهزة وايت ويل بقطع غيار أصلية وضمان، ولسنا التوكيل الرسمي للعلامة التجارية. جميع الشعارات مملوكة لأصحابها.
+        </div>
+        <p>© 2026 مركز صيانة وايت ويل مصر - الجودة هي هدفنا</p>
+    </footer>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        const startStats = () => {
+            counters.forEach(counter => {
+                const update = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + (target / 100));
+                        setTimeout(update, 30);
+                    } else { counter.innerText = target; }
+                };
+                update();
+            });
+        };
+        let observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) startStats();
+        }, { threshold: 0.5 });
+        observer.observe(document.querySelector('#stats-trigger'));
+    </script>
+</body>
+</html>

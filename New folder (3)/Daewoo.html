@@ -1,0 +1,237 @@
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة دايو | مركز الخدمة المنزلية المتخصص</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-daewoo: #003399; /* أزرق دايو الشهير */
+            --dark-daewoo: #002266;
+            --accent-silver: #e0e0e0;
+            --white: #ffffff;
+            --bg-light: #f0f2f5;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            background: var(--bg-light);
+            color: #333;
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* الهيدر */
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 28px; font-weight: 900; color: var(--primary-daewoo); letter-spacing: 2px; }
+        .logo span { color: #555; font-weight: 400; }
+
+        /* الواجهة */
+        .hero-daewoo {
+            background: linear-gradient(rgba(0, 51, 153, 0.85), rgba(0, 34, 102, 0.9)), 
+                        url('https://www.transparenttextures.com/patterns/cubes.png');
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 88%, 0% 100%);
+        }
+        .hero-daewoo h1 { font-size: 3.5rem; margin: 0; }
+        .hero-daewoo p { font-size: 1.4rem; margin: 20px auto; max-width: 800px; }
+
+        /* أزرار الاتصال */
+        .contact-mid-card {
+            background: white;
+            margin: -60px auto 40px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            width: 85%;
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            border-bottom: 8px solid var(--primary-daewoo);
+        }
+        .btns-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 20px; }
+        .call-btn-daewoo {
+            background: var(--primary-daewoo);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            flex: 1;
+            min-width: 280px;
+            transition: 0.3s;
+        }
+        .call-btn-daewoo:hover { background: var(--dark-daewoo); transform: scale(1.05); }
+
+        /* الأرقام المتحركة */
+        .stats-wrap {
+            background: #222;
+            color: white;
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .stat-item h2 { font-size: 3.5rem; color: #4dabf7; margin: 0; }
+
+        /* محتوى SEO */
+        .seo-content { padding: 80px 10%; background: white; }
+        .seo-content h2 { color: var(--primary-daewoo); font-size: 2.3rem; margin-bottom: 40px; text-align: center; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-box { background: #f8f9fa; padding: 30px; border-radius: 15px; border-top: 5px solid var(--primary-daewoo); }
+
+        /* المحافظات */
+        .districts { padding: 60px 10%; text-align: center; }
+        .pill { display: inline-block; background: var(--primary-daewoo); color: white; padding: 8px 20px; margin: 5px; border-radius: 4px; font-weight: bold; }
+
+        /* الفورم */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 70px 10%; }
+        .info-card { background: var(--primary-daewoo); color: white; padding: 45px; border-radius: 20px; }
+        .form-white { background: white; padding: 45px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; font-family: 'Cairo'; }
+        .btn-submit { background: #333; color: white; border: none; padding: 18px; width: 100%; border-radius: 8px; font-weight: 900; cursor: pointer; }
+
+        /* عائم */
+        .float-wrap { position: fixed; bottom: 30px; left: 30px; z-index: 2000; display: flex; flex-direction: column; gap: 15px; }
+        .f-circle { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .f-wa { background: #25d366; }
+        .f-call { background: var(--primary-daewoo); animation: pulse 2s infinite; }
+
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(0, 51, 153, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(0, 51, 153, 0); } 100% { box-shadow: 0 0 0 0 rgba(0, 51, 153, 0); } }
+
+        footer { background: #111; color: white; padding: 60px 10% 20px; text-align: center; }
+        .disclaimer { border: 1px solid #444; padding: 20px; margin-bottom: 30px; font-size: 0.85rem; color: #888; }
+
+        @media (max-width: 850px) {
+            .form-grid { grid-template-columns: 1fr; }
+            .hero-daewoo h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">DAEWOO <span>ELECTRONICS</span></div>
+        <div style="font-weight: 900; color: var(--primary-daewoo); font-size: 1.2rem;">01555146374</div>
+    </header>
+
+    <section class="hero-daewoo">
+        <h1>صيانة دايو الكورية</h1>
+        <p>مركز الخدمة المخصص لإصلاح ميكروويف، ثلاجات، وغسالات دايو العالمية. دقة في التشخيص وسرعة في التنفيذ بقطع الغيار الأصلية.</p>
+    </section>
+
+    <div class="contact-mid-card">
+        <h2>قسم بلاغات أعطال دايو</h2>
+        <div class="btns-wrap">
+            <a href="tel:01555146374" class="call-btn-daewoo"><i class="fas fa-phone-alt"></i> 01555146374</a>
+        </div>
+        <p style="margin-top: 15px; color: #666;">خدمة الصيانة المنزلية الفورية متوفرة الآن</p>
+    </div>
+
+    <section class="stats-wrap" id="stats-trigger">
+        <div class="stat-item"><h2 class="counter" data-target="20">0</h2><p>سنة خبرة</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="180">0</h2><p>فني مختص</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="100">0</h2><p>قطع غيار أصلية</p></div>
+    </section>
+
+    <section class="seo-content">
+        <h2>خدمات صيانة أجهزة دايو الكهربائية</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h3>🍲 صيانة الميكروويف</h3>
+                <p>متخصصون في إصلاح أعطال التاتش، الميجنترون، وعدم التسخين لميكروويف دايو بجميع أحجامه.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🧊 ثلاجات دايو</h3>
+                <p>صيانة ثلاجات دايو العملاقة (SXS)، وضبط التبريد الرقمي وتغيير كروت التحكم الأصلية.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🧼 غسالات دايو</h3>
+                <p>إصلاح مشاكل التوازن، الصوت العالي، وتغيير مساعدين وغسالات دايو الفول أوتوماتيك.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="districts">
+        <h2>تغطية شاملة لمراكز دايو</h2>
+        <div class="pill">القاهرة</div><div class="pill">الإسكندرية</div><div class="pill">الجيزة</div>
+        <div class="pill">الشرقية</div><div class="pill">الغربية</div><div class="pill">الدقهلية</div>
+    </section>
+
+    <section class="form-grid">
+        <div class="info-card">
+            <h2>سجل طلب صيانة دايو</h2>
+            <p>بعد إرسال البيانات، سيقوم مهندس متخصص بالاتصال بك لتحديد موعد الزيارة المنزلية.</p>
+            <div style="font-size: 2rem; margin: 30px 0; font-weight: 900;">
+                <p><i class="fas fa-tools"></i> 01555146374</p>
+            </div>
+            <p><i class="fas fa-check"></i> فحص شامل للجهد الكهربائي للجهاز.</p>
+            <p><i class="fas fa-check"></i> ضمان لمدة 6 إلى 12 شهر.</p>
+        </div>
+        <div class="form-white">
+            <h3>بيانات الجهاز والعنوان</h3>
+            <form>
+                <input type="text" placeholder="الاسم" required>
+                <input type="tel" placeholder="رقم التواصل" required>
+                <select required>
+                    <option value="">نوع جهاز دايو</option>
+                    <option>ميكروويف دايو</option>
+                    <option>ثلاجة دايو</option>
+                    <option>غسالة دايو</option>
+                    <option>ديب فريزر دايو</option>
+                </select>
+                <textarea rows="3" placeholder="اكتب مشكلة الجهاز هنا"></textarea>
+                <button type="submit" class="btn-submit">إرسال البلاغ</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="float-wrap">
+        <a href="https://wa.me/201555146374" class="f-circle f-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01555146374" class="f-circle f-call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <footer>
+        <div class="disclaimer">
+            تنويه: نحن مركز صيانة حر ومستقل نقوم بتقديم خدمات الدعم الفني لأجهزة دايو بقطع غيار أصلية، ولسنا التوكيل الرسمي التابع للشركة في مصر. جميع الحقوق والأسماء التجارية مملوكة لأصحابها.
+        </div>
+        <p>© 2026 مركز خدمة دايو - كفاءة كورية على أرض مصرية</p>
+    </footer>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        const startStats = () => {
+            counters.forEach(counter => {
+                const update = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + (target / 100));
+                        setTimeout(update, 30);
+                    } else { counter.innerText = target; }
+                };
+                update();
+            });
+        };
+        let observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) startStats();
+        }, { threshold: 0.5 });
+        observer.observe(document.querySelector('#stats-trigger'));
+    </script>
+</body>
+</html>

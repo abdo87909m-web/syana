@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة كريازي | المركز المتخصص للإصلاح المنزلي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-kiriazi: #008148; /* أخضر كريازي الشهير */
+            --dark-kiriazi: #005f35;
+            --accent-silver: #c0c0c0;
+            --white: #ffffff;
+            --bg-light: #f4fbf7;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            background: var(--bg-light);
+            color: #333;
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* الهيدر */
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 26px; font-weight: 900; color: var(--primary-kiriazi); }
+        .logo span { color: #555; }
+
+        /* الواجهة */
+        .hero-kiriazi {
+            background: linear-gradient(rgba(0, 129, 72, 0.9), rgba(0, 95, 53, 0.8)), 
+                        url('https://www.transparenttextures.com/patterns/grid-me.png');
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+        .hero-kiriazi h1 { font-size: 3.5rem; margin: 0; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+        .hero-kiriazi p { font-size: 1.4rem; margin: 20px auto; max-width: 800px; }
+
+        /* أزرار الاتصال */
+        .contact-mid-card {
+            background: white;
+            margin: -60px auto 40px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+            width: 85%;
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            border-top: 8px solid var(--primary-kiriazi);
+        }
+        .contact-mid-card h2 { color: var(--primary-kiriazi); margin-bottom: 25px; }
+        .btns-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .call-btn-kiriazi {
+            background: var(--primary-kiriazi);
+            color: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            flex: 1;
+            min-width: 280px;
+            transition: 0.3s;
+            box-shadow: 0 8px 20px rgba(0, 129, 72, 0.3);
+        }
+        .call-btn-kiriazi:hover { transform: translateY(-5px); background: var(--dark-kiriazi); }
+
+        /* الأرقام المتحركة */
+        .stats-wrap {
+            background: #222;
+            color: white;
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .stat-item h2 { font-size: 3.5rem; color: var(--primary-kiriazi); margin: 0; }
+        .stat-item p { font-size: 1.2rem; font-weight: bold; }
+
+        /* مميزات الخدمة */
+        .seo-content { padding: 80px 10%; background: white; }
+        .seo-content h2 { color: var(--primary-kiriazi); font-size: 2.3rem; border-right: 6px solid var(--primary-kiriazi); padding-right: 15px; margin-bottom: 35px; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-box { background: #f9fffb; padding: 30px; border-radius: 15px; border-bottom: 5px solid var(--primary-kiriazi); }
+
+        /* المحافظات */
+        .districts { padding: 60px 10%; text-align: center; }
+        .pill-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 25px; }
+        .pill { background: white; border: 1.5px solid var(--primary-kiriazi); color: var(--primary-kiriazi); padding: 8px 18px; border-radius: 25px; font-weight: bold; }
+
+        /* النموذج */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 70px 10%; }
+        .info-card { background: var(--primary-kiriazi); color: white; padding: 45px; border-radius: 25px; }
+        .form-white { background: white; padding: 45px; border-radius: 25px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 10px; font-family: 'Cairo'; box-sizing: border-box; }
+        .btn-submit { background: #222; color: white; border: none; padding: 18px; width: 100%; border-radius: 10px; font-weight: 900; font-size: 1.2rem; cursor: pointer; }
+
+        /* عائم */
+        .float-wrap { position: fixed; bottom: 30px; left: 30px; z-index: 2000; display: flex; flex-direction: column; gap: 15px; }
+        .f-circle { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .f-wa { background: #25d366; }
+        .f-call { background: var(--primary-kiriazi); animation: pulse 2s infinite; }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+
+        footer { background: #111; color: white; padding: 60px 10% 20px; text-align: center; }
+        .disclaimer { border: 1px dashed var(--primary-kiriazi); padding: 20px; margin-bottom: 30px; color: #aaa; font-size: 0.9rem; }
+
+        @media (max-width: 850px) {
+            .form-grid { grid-template-columns: 1fr; }
+            .hero-kiriazi h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KIRIAZI <span>SERVICE</span></div>
+        <div style="font-weight: 900; color: var(--primary-kiriazi); font-size: 1.3rem;">01555146374</div>
+    </header>
+
+    <section class="hero-kiriazi">
+        <h1>صيانة كريازي المنزلية</h1>
+        <p>المركز الرائد لإصلاح ثلاجات، ديب فريزر، وبوتاجازات كريازي باستخدام أحدث المعدات وقطع الغيار الأصلية.</p>
+    </section>
+
+    <div class="contact-mid-card">
+        <h2>بلاغات أعطال كريازي - الخط الساخن</h2>
+        <div class="btns-wrap">
+            <a href="tel:01555146374" class="call-btn-kiriazi"><i class="fas fa-phone-alt"></i> 01555146374</a>
+        </div>
+        <p style="margin-top: 20px; font-weight: bold; color: #666;">مهندسون متخصصون في أعطال الكارتة والديجيتال</p>
+    </div>
+
+    <section class="stats-wrap" id="stats-trigger">
+        <div class="stat-item"><h2 class="counter" data-target="30">0</h2><p>عام من العطاء</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="200">0</h2><p>فني متخصص</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="100">0</h2><p>نسبة رضا العملاء %</p></div>
+    </section>
+
+    <section class="seo-content">
+        <h2>خدمات صيانة كريازي المتميزة</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h3>❄️ ثلاجات كريازي</h3>
+                <p>إصلاح جميع أعطال التبريد، شحن فريون أصلي، وتغيير التايمر والثرموستات فوراً بالمنزل.</p>
+            </div>
+            <div class="feature-box">
+                <h3>📦 ديب فريزر كريازي</h3>
+                <p>صيانة شاملة للديب فريزر الأفقي والرأسي (E4, E5) ومعالجة مشاكل تسريب الغاز.</p>
+            </div>
+            <div class="feature-box">
+                <h3>✅ قطع غيار بالضمان</h3>
+                <p>جميع قطع الغيار المستخدمة أصلية 100% مع ضمان حقيقي يصل إلى سنة من تاريخ الإصلاح.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="districts">
+        <h2>نصلكم أينما كنتم في جميع المحافظات</h2>
+        <div class="pill-wrap">
+            <span class="pill">القاهرة</span><span class="pill">الجيزة</span><span class="pill">الإسكندرية</span>
+            <span class="pill">الشرقية</span><span class="pill">الدقهلية</span><span class="pill">الغربية</span>
+            <span class="pill">المنوفية</span><span class="pill">القليوبية</span><span class="pill">البحيرة</span>
+        </div>
+    </section>
+
+    <section class="form-grid">
+        <div class="info-card">
+            <h2>قسم الدعم المباشر - كريازي</h2>
+            <p>تواصل معنا لتحديد موعد زيارة منزلية. نغطي جميع مناطق الجمهورية بسيارات مجهزة.</p>
+            <div style="font-size: 2.2rem; margin: 30px 0; font-weight: 900;">
+                <p><i class="fas fa-headset"></i> 01555146374</p>
+            </div>
+            <p><i class="fas fa-shipping-fast"></i> زيارة منزلية خلال 24 ساعة.</p>
+        </div>
+        <div class="form-white">
+            <h3>طلب صيانة فورية</h3>
+            <form>
+                <input type="text" placeholder="الاسم" required>
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <select required>
+                    <option value="">نوع جهاز كريازي</option>
+                    <option>ثلاجة كريازي</option>
+                    <option>ديب فريزر كريازي</option>
+                    <option>بوتاجاز كريازي</option>
+                    <option>سخان كريازي</option>
+                </select>
+                <textarea rows="4" placeholder="تفاصيل العطل والعنوان"></textarea>
+                <button type="submit" class="btn-submit">تسجيل الطلب الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="float-wrap">
+        <a href="https://wa.me/201555146374" class="f-circle f-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01555146374" class="f-circle f-call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <footer>
+        <div class="disclaimer">
+            ⚠️ تنبيه: نحن مركز صيانة خاص متخصص في صيانة أجهزة كريازي، ونعمل بقطع غيار أصلية بضمان المركز. لسنا الشركة المصنعة الرسمية.
+        </div>
+        <p>© 2026 جميع الحقوق محفوظة لخدمات دعم كريازي مصر</p>
+    </footer>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        const speed = 150;
+        const startStats = () => {
+            counters.forEach(counter => {
+                const update = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(update, 20);
+                    } else { counter.innerText = target; }
+                };
+                update();
+            });
+        };
+        let observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) startStats();
+        }, { threshold: 1.0 });
+        observer.observe(document.querySelector('#stats-trigger'));
+    </script>
+</body>
+</html>

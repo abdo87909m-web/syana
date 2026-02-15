@@ -1,0 +1,210 @@
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صيانة كولدير | المركز المعتمد لإصلاح مبردات المياه</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --koldair-blue: #00a8e8; /* أزرق كولدير المنعش */
+            --koldair-dark: #007ea7;
+            --ice-white: #f0faff;
+            --text-gray: #444;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            background: var(--ice-white);
+            color: var(--text-gray);
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* الهيدر */
+        header {
+            background: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0, 168, 232, 0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 28px; font-weight: 900; color: var(--koldair-blue); }
+        .logo span { color: var(--koldair-dark); }
+
+        /* الواجهة */
+        .hero-koldair {
+            background: linear-gradient(rgba(0, 168, 232, 0.85), rgba(0, 126, 167, 0.9)), 
+                        url('https://www.transparenttextures.com/patterns/water-bubbles.png');
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+        .hero-koldair h1 { font-size: 3.5rem; margin: 0; text-shadow: 2px 2px 10px rgba(0,0,0,0.2); }
+        .hero-koldair p { font-size: 1.4rem; margin: 20px auto; max-width: 800px; }
+
+        /* أزرار الاتصال */
+        .contact-mid-card {
+            background: white;
+            margin: -60px auto 40px;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 45px rgba(0, 126, 167, 0.15);
+            width: 85%;
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            border-top: 8px solid var(--koldair-blue);
+        }
+        .call-btn-koldair {
+            background: var(--koldair-blue);
+            color: white;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0, 168, 232, 0.3);
+        }
+        .call-btn-koldair:hover { background: var(--koldair-dark); transform: scale(1.03); }
+
+        /* الأرقام */
+        .stats-wrap { padding: 60px 10%; display: flex; justify-content: space-around; flex-wrap: wrap; text-align: center; }
+        .stat-item h2 { font-size: 3.5rem; color: var(--koldair-blue); margin: 0; }
+
+        /* المميزات */
+        .seo-content { padding: 60px 10%; background: white; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-box { background: #f9feff; padding: 30px; border-radius: 15px; border-left: 5px solid var(--koldair-blue); transition: 0.3s; }
+        .feature-box:hover { background: #e6f7ff; }
+
+        /* الفورم */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 70px 10%; }
+        .info-card { background: var(--koldair-dark); color: white; padding: 45px; border-radius: 20px; }
+        .form-white { background: white; padding: 45px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #d1e9f5; border-radius: 10px; font-family: 'Cairo'; }
+        .btn-submit { background: var(--koldair-blue); color: white; border: none; padding: 18px; width: 100%; border-radius: 10px; font-weight: 900; cursor: pointer; }
+
+        /* عائم */
+        .float-wrap { position: fixed; bottom: 30px; left: 30px; z-index: 2000; display: flex; flex-direction: column; gap: 15px; }
+        .f-circle { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .f-wa { background: #25d366; }
+        .f-call { background: var(--koldair-blue); animation: pulse 2s infinite; }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+
+        footer { background: #002b3a; color: #b3d9e6; padding: 60px 10% 20px; text-align: center; }
+        .disclaimer { border: 1px solid #004d66; padding: 20px; margin-bottom: 30px; font-size: 0.85rem; }
+
+        @media (max-width: 850px) { .form-grid { grid-template-columns: 1fr; } .hero-koldair h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KOLDAIR <span>Service</span></div>
+        <div style="font-weight: 900; color: var(--koldair-blue); font-size: 1.2rem;">01555146374</div>
+    </header>
+
+    <section class="hero-koldair">
+        <h1>صيانة كولدير الأصلية</h1>
+        <p>المركز المتخصص لإصلاح مبردات مياه كولدير، الثلاجات، والديب فريزر. ريادة في التبريد منذ عقود بقطع غيار أصلية 100%.</p>
+    </section>
+
+    <div class="contact-mid-card">
+        <h2>بلاغات أعطال مبردات كولدير</h2>
+        <div class="btns-wrap">
+            <a href="tel:01555146374" class="call-btn-koldair"><i class="fas fa-phone-alt"></i> 01555146374</a>
+        </div>
+        <p style="margin-top: 15px; font-weight: bold; color: var(--koldair-dark);">تعقيم وتطهير المبردات مع كل صيانة دورية</p>
+    </div>
+
+    <section class="stats-wrap" id="stats-trigger">
+        <div class="stat-item"><h2 class="counter" data-target="40">0</h2><p>عام من الثقة</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="100">0</h2><p>سيارة صيانة</p></div>
+        <div class="stat-item"><h2 class="counter" data-target="100">0</h2><p>% قطع غيار أصلية</p></div>
+    </section>
+
+    <section class="seo-content">
+        <div class="features">
+            <div class="feature-box">
+                <h3>🚰 مبردات المياه</h3>
+                <p>إصلاح أعطال عدم التبريد، تسريب المياه، وتغيير الحنفيات والمواتير الأصلية لكافة موديلات كولدير.</p>
+            </div>
+            <div class="feature-box">
+                <h3>🧊 ثلاجات كولدير</h3>
+                <p>صيانة شاملة وشحن فريون عالي الجودة لثلاجات ومبردات كولدير التجارية والمنزلية.</p>
+            </div>
+            <div class="feature-box">
+                <h3>✨ تعقيم المبردات</h3>
+                <p>نقدم خدمة تنظيف وتعقيم خزانات المياه داخل المبردات لضمان مياه صحية ونقية لك ولأسرتك.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-grid">
+        <div class="info-card">
+            <h2>دعم فني كولدير المباشر</h2>
+            <p>سواء كنت تمتلك مبرد مياه للمنزل أو للشركة، فريقنا جاهز للزيارة الفورية وإتمام الصيانة في مكانك.</p>
+            <div style="font-size: 2rem; margin: 30px 0; font-weight: 900;">
+                <p><i class="fas fa-snowflake"></i> 01555146374</p>
+            </div>
+        </div>
+        <div class="form-white">
+            <h3>تسجيل طلب صيانة / تعقيم</h3>
+            <form>
+                <input type="text" placeholder="الاسم" required>
+                <input type="tel" placeholder="رقم الموبايل" required>
+                <select required>
+                    <option value="">نوع جهاز كولدير</option>
+                    <option>مبرد مياه كولدير</option>
+                    <option>ثلاجة كولدير</option>
+                    <option>ديب فريزر كولدير</option>
+                </select>
+                <textarea rows="3" placeholder="وصف العطل أو العنوان"></textarea>
+                <button type="submit" class="btn-submit">إرسال الطلب</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="float-wrap">
+        <a href="https://wa.me/201555146374" class="f-circle f-wa" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:01555146374" class="f-circle f-call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <footer>
+        <div class="disclaimer">
+            تنبيه: نحن مركز صيانة متخصص ومستقل نقدم خدمات الإصلاح المنزلي لأجهزة ومبردات كولدير بقطع غيار أصلية، ولسنا التوكيل الرسمي للشركة. جميع العلامات التجارية مملوكة لأصحابها.
+        </div>
+        <p>© 2026 مركز خدمة كولدير - انتعاش يدوم</p>
+    </footer>
+
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        const startStats = () => {
+            counters.forEach(counter => {
+                const update = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + (target / 50));
+                        setTimeout(update, 40);
+                    } else { counter.innerText = target; }
+                };
+                update();
+            });
+        };
+        let observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) startStats();
+        }, { threshold: 0.5 });
+        observer.observe(document.querySelector('#stats-trigger'));
+    </script>
+</body>
+</html>

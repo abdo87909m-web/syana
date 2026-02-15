@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="المركز الهندسي الموحد - خدمات صيانة وإصلاح الأجهزة المنزلية الموثوقة">
+    <meta name="keywords" content="صيانة, أجهزة منزلية, ثلاجات, غسالات, تكييف, LG, Samsung">
+    
+    <title>المركز الهندسي الموحد | صيانة الأجهزة المنزلية</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        /* تحسينات إضافية للصفحة الرئيسية */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .stat-box {
+            background: rgba(255, 204, 0, 0.1);
+            border-right: 4px solid var(--accent);
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .stat-box:hover {
+            background: rgba(255, 204, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .stat-box .number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .stat-box .label {
+            color: var(--gray-dark);
+            font-size: 1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 30px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .feature:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            color: var(--primary);
+            margin: 15px 0;
+            font-size: 1.3rem;
+        }
+
+        .feature p {
+            color: var(--gray-dark);
+            margin: 0;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: var(--white);
+            padding: 60px 5%;
+            text-align: center;
+            border-radius: 20px;
+            margin: 60px 5%;
+        }
+
+        .cta-section h2 {
+            font-size: 2.2rem;
+            margin: 0 0 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin: 0 0 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .testimonial-stars {
+            color: var(--accent);
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: var(--gray-dark);
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .testimonial-role {
+            font-size: 0.9rem;
+            color: var(--gray-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- ============================================
+         الرأس والتنقل
+         ============================================ -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-tools"></i>
+                <span>المركز الموحد</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#brands">الماركات</a></li>
+                <li><a href="#about">عن الشركة</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         الهيرو سكشن
+         ============================================ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>صيانة احترافية لأجهزتك المنزلية</h1>
+            <p>نقدم خدمات صيانة وإصلاح موثوقة لجميع أنواع الأجهزة المنزلية بأسعار منافسة وضمان كامل</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-phone-alt"></i> اطلب الخدمة الآن
+                </a>
+                <a href="#services" class="btn btn-secondary">
+                    <i class="fas fa-info-circle"></i> تعرف على خدماتنا
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         الإحصائيات
+         ============================================ -->
+    <section style="background: var(--white); padding: 60px 5%;">
+        <h2 class="section-title">ثقة الآلاف من العملاء</h2>
+        <div class="stats">
+            <div class="stat-box">
+                <span class="number">5000+</span>
+                <span class="label">عميل راضٍ</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">15+</span>
+                <span class="label">سنة خبرة</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">24/7</span>
+                <span class="label">خدمة العملاء</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">100%</span>
+                <span class="label">ضمان الجودة</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         الخدمات الرئيسية
+         ============================================ -->
+    <section id="services" style="background: var(--text-light);">
+        <h2 class="section-title">خدماتنا الرئيسية</h2>
+        
+        <div class="features-grid">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-snowflake"></i>
+                </div>
+                <h3>تكييف الهواء</h3>
+                <p>صيانة دورية وإصلاح أعطال التكييفات بجميع أنواعها</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <h3>الثلاجات والمجمدات</h3>
+                <p>إصلاح سريع وفعال لجميع مشاكل التبريد</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-water"></i>
+                </div>
+                <h3>الغسالات الأتوماتيكية</h3>
+                <p>صيانة شاملة وإصلاح عطل كهربائي وميكانيكي</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3>السخانات والأفران</h3>
+                <p>خدمات إصلاح آمنة وموثوقة</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-plug"></i>
+                </div>
+                <h3>الأجهزة الكهربائية</h3>
+                <p>صيانة جميع الأجهزة الكهربائية المنزلية</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-life-ring"></i>
+                </div>
+                <h3>ضمان كامل</h3>
+                <p>ضمان على جميع قطع الغيار والصيانة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         بطاقات الماركات
+         ============================================ -->
+    <section id="brands" style="background: var(--white);">
+        <h2 class="section-title">الماركات التي نتعامل معها</h2>
+        <p style="text-align: center; color: var(--gray-dark); margin-bottom: 30px;">
+            نقدم خدمات صيانة احترافية لجميع الماركات العالمية والمحلية الموثوقة
+        </p>
+        
+        <div class="brands-grid">
+            <a href="lg.html" class="brand-item">
+                <div>
+                    <i class="fas fa-mobile-alt" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>LG</h4>
+                </div>
+            </a>
+            <a href="Samsung.html" class="brand-item">
+                <div>
+                    <i class="fas fa-tv" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Samsung</h4>
+                </div>
+            </a>
+            <a href="Ariston.html" class="brand-item">
+                <div>
+                    <i class="fas fa-bath" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Ariston</h4>
+                </div>
+            </a>
+            <a href="Daewoo.html" class="brand-item">
+                <div>
+                    <i class="fas fa-cube" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Daewoo</h4>
+                </div>
+            </a>
+            <a href="Hitachi.html" class="brand-item">
+                <div>
+                    <i class="fas fa-fan" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Hitachi</h4>
+                </div>
+            </a>
+            <a href="Kiriazi.html" class="brand-item">
+                <div>
+                    <i class="fas fa-snowflake" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Kiriazi</h4>
+                </div>
+            </a>
+            <a href="Koldair.html" class="brand-item">
+                <div>
+                    <i class="fas fa-thermometer-half" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Koldair</h4>
+                </div>
+            </a>
+            <a href="toshiba.html" class="brand-item">
+                <div>
+                    <i class="fas fa-rocket" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Toshiba</h4>
+                </div>
+            </a>
+            <a href="Unionaire.html" class="brand-item">
+                <div>
+                    <i class="fas fa-wind" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Unionaire</h4>
+                </div>
+            </a>
+            <a href="whitepoint.html" class="brand-item">
+                <div>
+                    <i class="fas fa-lightbulb" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>White Point</h4>
+                </div>
+            </a>
+            <a href="whitewhale.html" class="brand-item">
+                <div>
+                    <i class="fas fa-wrench" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>White Whale</h4>
+                </div>
+            </a>
+            <a href="Zanussi.html" class="brand-item">
+                <div>
+                    <i class="fas fa-cog" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h4>Zanussi</h4>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ============================================
+         الشهادات والتقييمات
+         ============================================ -->
+    <section style="background: var(--text-light);">
+        <h2 class="section-title">آراء العملاء</h2>
+        
+        <div class="testimonials">
+            <div class="testimonial">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "خدمة ممتازة وفنيين محترفين جداً. جاءوا في الموعد المحدد وحلوا المشكلة بسرعة. أنصح الجميع"
+                </p>
+                <span class="testimonial-author">محمد أحمد</span>
+                <span class="testimonial-role">عميل منذ 3 سنوات</span>
+            </div>
+
+            <div class="testimonial">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "أفضل مركز صيانة في المنطقة. الفنيين ملتزمين وودودين جداً والأسعار معقولة"
+                </p>
+                <span class="testimonial-author">فاطمة علي</span>
+                <span class="testimonial-role">عميل جديد</span>
+            </div>
+
+            <div class="testimonial">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "خدمة سريعة واحترافية جداً. لديهم قطع غيار أصلية وضمان شامل على العمل"
+                </p>
+                <span class="testimonial-author">عمر حسن</span>
+                <span class="testimonial-role">عميل دائم</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         دعوة للعمل (Call to Action)
+         ============================================ -->
+    <section class="cta-section">
+        <h2>هل تحتاج إلى صيانة الآن؟</h2>
+        <p>اتصل بنا اليوم واحصل على خدمة سريعة واحترافية. فريقنا جاهز لمساعدتك 24/7</p>
+        <a href="tel:+201234567890" class="btn btn-primary">
+            <i class="fas fa-phone-alt"></i> اتصل الآن
+        </a>
+    </section>
+
+    <!-- ============================================
+         عن الشركة
+         ============================================ -->
+    <section id="about" style="background: var(--white);">
+        <h2 class="section-title">عن المركز الهندسي الموحد</h2>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; align-items: center;">
+            <div>
+                <h3 style="color: var(--primary); font-size: 1.5rem; margin-bottom: 15px;">رسالتنا</h3>
+                <p style="color: var(--gray-dark); line-height: 1.8; margin: 0 0 20px;">
+                    تقديم خدمات صيانة وإصلاح عالية الجودة لأجهزتك المنزلية بأيدٍ أمينة وفنيين محترفين، مع الالتزام بأعلى معايير الأمان والجودة.
+                </p>
+                <h3 style="color: var(--primary); font-size: 1.5rem; margin: 30px 0 15px;">الرؤية</h3>
+                <p style="color: var(--gray-dark); line-height: 1.8; margin: 0;">
+                    أن نصبح الخيار الأول لخدمات الصيانة في المنطقة، معروفين بالاحترافية والسرعة والأمانة.
+                </p>
+            </div>
+            <div style="background: linear-gradient(135deg, var(--primary), var(--primary-light)); border-radius: 15px; padding: 30px; color: var(--white); text-align: center;">
+                <i class="fas fa-award" style="font-size: 3rem; margin-bottom: 15px; display: block;"></i>
+                <h3 style="margin: 0 0 15px;">جودة معروفة</h3>
+                <p style="margin: 0;">نحن فخورون بسمعتنا الممتازة وثقة آلاف العملاء بنا على مدار السنين</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         تواصل معنا
+         ============================================ -->
+    <section id="contact" style="background: var(--text-light);">
+        <h2 class="section-title">تواصل معنا</h2>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px;">
+            <div style="background: var(--white); padding: 30px; border-radius: 15px; text-align: center; box-shadow: var(--shadow);">
+                <i class="fas fa-phone" style="font-size: 2rem; color: var(--primary); margin-bottom: 15px; display: block;"></i>
+                <h3 style="color: var(--primary); margin: 0 0 10px;">رقم الهاتف</h3>
+                <a href="tel:+201234567890" style="color: var(--gray-dark); text-decoration: none;">
+                    +20 123 456 7890
+                </a>
+            </div>
+            <div style="background: var(--white); padding: 30px; border-radius: 15px; text-align: center; box-shadow: var(--shadow);">
+                <i class="fas fa-envelope" style="font-size: 2rem; color: var(--primary); margin-bottom: 15px; display: block;"></i>
+                <h3 style="color: var(--primary); margin: 0 0 10px;">البريد الإلكتروني</h3>
+                <a href="mailto:info@example.com" style="color: var(--gray-dark); text-decoration: none;">
+                    info@example.com
+                </a>
+            </div>
+            <div style="background: var(--white); padding: 30px; border-radius: 15px; text-align: center; box-shadow: var(--shadow);">
+                <i class="fas fa-map-marker-alt" style="font-size: 2rem; color: var(--primary); margin-bottom: 15px; display: block;"></i>
+                <h3 style="color: var(--primary); margin: 0 0 10px;">العنوان</h3>
+                <p style="color: var(--gray-dark); margin: 0;">الشارع الرئيسي، المدينة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         التذييل
+         ============================================ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>عن الشركة</h4>
+                <p>المركز الهندسي الموحد متخصص في صيانة وإصلاح جميع أنواع الأجهزة المنزلية بجودة عالية وضمان كامل.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>الخدمات</h4>
+                <ul>
+                    <li><a href="#services">صيانة التكييفات</a></li>
+                    <li><a href="#services">إصلاح الثلاجات</a></li>
+                    <li><a href="#services">صيانة الغسالات</a></li>
+                    <li><a href="#services">خدمات سريعة</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#brands">الماركات</a></li>
+                    <li><a href="#about">عن الشركة</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ساعات العمل</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li>السبت - الخميس: 9:00 - 21:00</li>
+                    <li>الجمعة: مغلق</li>
+                    <li style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 15px;">خدمة طوارئ 24/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 المركز الهندسي الموحد. جميع الحقوق محفوظة. | صُنع بحب <i class="fas fa-heart" style="color: var(--accent);"></i></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
